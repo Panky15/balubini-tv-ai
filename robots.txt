@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://panky15.github.io/balubini-tv-ai/sitemap.xml
